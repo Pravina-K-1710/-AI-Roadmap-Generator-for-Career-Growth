@@ -1,0 +1,195 @@
+{
+  "users": [
+    {
+      "id": "fef74b9a-ebeb-489b-b932-09b0b32bf8ec",
+      "name": "pravina",
+      "email": "pra@gmail.com",
+      "password_hash": "$2b$10$c0rvCuXcFhqvjrURCpfghuCYuuotvjmFuZ4UGQl0sJWhqQCLQIN4y",
+      "goal": "ML Engineer",
+      "skillLevel": "Beginner",
+      "timePerWeek": 6,
+      "createdAt": "2026-06-02T02:25:18.937Z",
+      "updatedAt": "2026-06-02T02:25:18.937Z"
+    },
+    {
+      "id": "cc21ae5e-ce57-4f6f-9547-7d55e26aa9a3",
+      "name": "thaizh",
+      "email": "t@gmail.com",
+      "password_hash": "$2b$10$tZ/4mDhY9CZRP0uuSYz29Ocx7EsE60nXadJxBaB8Ont88VLGe6GIS",
+      "goal": "ML Engineer",
+      "skillLevel": "Beginner",
+      "timePerWeek": 6,
+      "createdAt": "2026-06-02T02:25:56.152Z",
+      "updatedAt": "2026-06-02T02:25:56.152Z"
+    },
+    {
+      "id": "b5a8bd42-b62f-4be1-a27f-aad65bdfbc43",
+      "name": "Latha",
+      "email": "latha@gmail.com",
+      "password_hash": "$2b$10$9bYEMvS1nKu.50oL95o.PuSqlxZFI2Wp.5mxKfW9hoCl2rpzHFrba",
+      "goal": "ML Engineer",
+      "skillLevel": "Beginner",
+      "timePerWeek": 6,
+      "createdAt": "2026-06-02T02:29:03.748Z",
+      "updatedAt": "2026-06-02T02:29:03.748Z"
+    },
+    {
+      "id": "a67aef91-a03b-4031-a099-29dd0ed6c96a",
+      "name": "Mithun",
+      "email": "m@gmail.com",
+      "password_hash": "$2b$10$2UI.ceUf.bCDQ9klp9yXle1i5PVwx3PIPVBiJ6GJ4SeCQeoaN9/eO",
+      "goal": "ML Engineer",
+      "skillLevel": "Beginner",
+      "timePerWeek": 6,
+      "createdAt": "2026-06-02T02:30:42.470Z",
+      "updatedAt": "2026-06-02T02:30:42.470Z"
+    },
+    {
+      "id": "f00c59b1-412c-4b3d-b7ac-31edd91b16a4",
+      "name": "Mithun",
+      "email": "mi@gmail.com",
+      "password_hash": "$2b$10$z8EN9h8pY1LareJsc6gYYOxIF9Ohi1ZBVgLsBrA3QMWtosTmsvQqi",
+      "goal": "ML Engineer",
+      "skillLevel": "Beginner",
+      "timePerWeek": 6,
+      "createdAt": "2026-06-02T02:35:29.992Z",
+      "updatedAt": "2026-06-02T02:35:29.992Z"
+    },
+    {
+      "id": "cd9e0f3b-569e-4255-9464-f4963faffcaa",
+      "name": "Suba",
+      "email": "s@gmail.com",
+      "password_hash": "$2b$10$Y2jFk.0CQEixzgya1BWWY.cE2Ponp9ru1G6vOjzMKWtVmggXwgnw6",
+      "goal": "ML Engineer",
+      "skillLevel": "Beginner",
+      "timePerWeek": 6,
+      "createdAt": "2026-06-02T02:37:51.534Z",
+      "updatedAt": "2026-06-02T02:37:51.534Z"
+    },
+    {
+      "id": "a5f05f0e-97c7-42bf-b8c3-e43f06fffb8b",
+      "name": "Asvi",
+      "email": "asvi@gmail.com",
+      "password_hash": "$2b$10$n2oaeYUug2oFHYReW2ykT.7t.NwWhtgSIhOH4Nw2sKwdiUUoa7hvi",
+      "goal": "ML Engineer",
+      "skillLevel": "Beginner",
+      "timePerWeek": 6,
+      "createdAt": "2026-06-02T02:41:25.654Z",
+      "updatedAt": "2026-06-02T02:41:25.654Z"
+    },
+    {
+      "id": "183e985e-c24f-4ce2-9d29-eb656d21bbd7",
+      "name": "Asvi",
+      "email": "as@gmail.com",
+      "password_hash": "$2b$10$U8/BQgd93d1B1pMFsiP/9.IPF5Aj78/qS7uRpjxjdYqkCnNfsZtk.",
+      "goal": "ML Engineer",
+      "skillLevel": "Beginner",
+      "timePerWeek": 6,
+      "createdAt": "2026-06-02T02:42:24.027Z",
+      "updatedAt": "2026-06-02T02:42:24.027Z"
+    },
+    {
+      "id": "1e4bcb4c-76e1-40e4-b5e1-34c9325b4ad5",
+      "name": "Asvi",
+      "email": "a@gmail.com",
+      "password_hash": "$2b$10$XVaklS0PVZTspolRTkYuk.EbZ.YAdClUTS2UkaS5CO9uFYpTIQf.i",
+      "goal": "ML Engineer",
+      "skillLevel": "Beginner",
+      "timePerWeek": 6,
+      "createdAt": "2026-06-02T02:43:42.444Z",
+      "updatedAt": "2026-06-02T02:43:42.444Z"
+    },
+    {
+      "id": "bf45ddc1-f54f-4988-abf4-6df58906b9a4",
+      "name": "Test",
+      "email": "test@example.com",
+      "password_hash": "$2b$10$tBHaRnZ6TssL7JOx6z6xiuUixivH3d7eyj8ztowUnZOBitrVS7JMO",
+      "goal": "ML Engineer",
+      "skillLevel": "Beginner",
+      "timePerWeek": 5,
+      "createdAt": "2026-06-02T02:44:11.350Z",
+      "updatedAt": "2026-06-02T02:44:11.350Z"
+    },
+    {
+      "id": "62949024-3581-4615-88d6-b5fd8820789b",
+      "name": "hello",
+      "email": "h@gmail.com",
+      "password_hash": "$2b$10$lLWeh8m.s4yOzzSamCZhbuygwXXtOze76DMZ4C3aSP0znm3dY0k9K",
+      "goal": "ML Engineer",
+      "skillLevel": "Beginner",
+      "timePerWeek": 6,
+      "createdAt": "2026-06-02T02:46:59.550Z",
+      "updatedAt": "2026-06-02T02:46:59.550Z"
+    },
+    {
+      "id": "34e38ac0-bfe4-4b40-8c34-6c4fc5b70b27",
+      "name": "pravi",
+      "email": "pravin@gmail.com",
+      "password_hash": "$2b$10$UOC7GAD3ES2Z8MD393GITeymxe5F3VZ67ENIVXS8MkMTUxog4swDq",
+      "goal": "ML Engineer",
+      "skillLevel": "Beginner",
+      "timePerWeek": 6,
+      "createdAt": "2026-06-02T02:58:13.954Z",
+      "updatedAt": "2026-06-02T02:58:13.954Z"
+    },
+    {
+      "id": "702436b1-ba79-499f-9527-3c5a39c3dc04",
+      "name": "pravi",
+      "email": "pravi@gmail.com",
+      "password_hash": "$2b$10$INVU1h6nx9CI23RnaVV/Mue2FCVt7o1Im0ji4dHxJwcEppYR/fGdG",
+      "goal": "ML Engineer",
+      "skillLevel": "Beginner",
+      "timePerWeek": 6,
+      "createdAt": "2026-06-02T02:58:29.439Z",
+      "updatedAt": "2026-06-02T02:58:29.439Z"
+    },
+    {
+      "id": "fe90115c-1552-472f-a4da-45823c31d07a",
+      "name": "subash",
+      "email": "su@gmail.com",
+      "password_hash": "$2b$10$XIFsT/KEbBB4xNE84y1TFuzPW6.fg8fHBZHpFC0uamctcCridHhlK",
+      "goal": "ML Engineer",
+      "skillLevel": "Beginner",
+      "timePerWeek": 6,
+      "createdAt": "2026-06-02T02:59:54.639Z",
+      "updatedAt": "2026-06-02T02:59:54.639Z"
+    },
+    {
+      "id": "47faa8a4-97bf-4abe-a14b-1b91c16986c7",
+      "name": "pppp",
+      "email": "p@gmail.com",
+      "password_hash": "$2b$10$I46GfoMsXNN3IAnbsZk2yuXtej5EHJMT2ERBHBBlYqfryAPQ4/rEG",
+      "goal": "ML Engineer",
+      "skillLevel": "Beginner",
+      "timePerWeek": 6,
+      "createdAt": "2026-06-02T03:04:00.212Z",
+      "updatedAt": "2026-06-02T03:04:00.212Z"
+    },
+    {
+      "id": "9fa270c0-9b82-4471-9933-4d754a86139f",
+      "name": "pppp",
+      "email": "pe@gmail.com",
+      "password_hash": "$2b$10$Encg6vyfkWHtNO7a2qbP8elFuBNOXb1ObAusIB5w/vxFHMZk.CZp6",
+      "goal": "ML Engineer",
+      "skillLevel": "Beginner",
+      "timePerWeek": 6,
+      "createdAt": "2026-06-02T09:16:08.435Z",
+      "updatedAt": "2026-06-02T09:16:08.435Z"
+    },
+    {
+      "id": "218c9d58-8953-41f9-b1af-2c48469c9d52",
+      "name": "kesavan",
+      "email": "kesavan@gmail.com",
+      "password_hash": "$2b$10$079BNY9gxVSrMB1C/upc2OlvrwfyZIYqaHlEPL0EV6OG6c2Sm6rOW",
+      "goal": "ML Engineer",
+      "skillLevel": "Beginner",
+      "timePerWeek": 6,
+      "createdAt": "2026-06-04T10:17:18.995Z",
+      "updatedAt": "2026-06-04T10:17:18.995Z"
+    }
+  ],
+  "roadmaps": [],
+  "weeklyTasks": [],
+  "projects": [],
+  "progress": []
+}
