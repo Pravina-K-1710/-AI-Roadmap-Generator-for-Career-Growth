@@ -89,7 +89,20 @@ Set the following values:
 - `DATABASE_URL`
 - `NEXT_PUBLIC_API_URL`
 
-## Notes
+## Deployment
+
+The app is designed for a split deployment:
+
+- Frontend: Vercel, with the `frontend/` folder as the project root.
+- Backend: Render, using [render.yaml](render.yaml).
+
+After deployment, set these production values:
+
+- `API_BASE_URL` in the frontend to your Render backend URL.
+
+If you are deploying the full app, the first live link you will use is the Vercel frontend URL. The frontend will then call the Render backend through the Next.js rewrite configured from `API_BASE_URL`.
+
+- `API_BASE_URL`
 
 - The backend uses the OpenAI API for roadmap generation.
 - The app stores user progress and adapts learning plans over time.

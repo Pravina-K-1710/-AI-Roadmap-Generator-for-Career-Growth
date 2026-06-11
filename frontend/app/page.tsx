@@ -26,8 +26,6 @@ type ProgressData = {
   level: number;
 };
 
-const apiUrl = process.env.NEXT_PUBLIC_API_URL || "http://localhost:4000";
-
 const goals = ["ML Engineer", "Data Scientist", "AI Researcher", "AI Product Manager", "AI Infrastructure Engineer"];
 const levels = ["Beginner", "Intermediate", "Advanced"];
 
@@ -50,7 +48,7 @@ export default function HomePage() {
     setError("");
 
     try {
-      const response = await fetch(`${apiUrl}/api/roadmap/public-generate`, {
+      const response = await fetch("/api/roadmap/public-generate", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(form)
